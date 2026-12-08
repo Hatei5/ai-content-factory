@@ -1,0 +1,12 @@
+# 秘密情報
+.env
+*.key
+credentials*.json
+service_account*.json
+
+# 生成物・一時ファイル
+*.mp3
+*.mp4
+*.otf
+__pycache__/
+.ipynb_checkpoints/
